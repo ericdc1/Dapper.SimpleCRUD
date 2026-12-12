@@ -29,7 +29,7 @@
        pulled in by MySql.Data 8.4.0 (which can't be bumped further without dropping net472 support). -->
   <ItemGroup>
     <PackageReference Include="BouncyCastle.Cryptography" Version="2.6.2" />
-    <PackageReference Include="System.Text.Json" Version="10.0.11" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
   <ItemGroup Condition=" '$(TargetFramework)' == 'net8.0'">
     <PackageReference Include="System.Drawing.Common" Version="10.0.11" />
